@@ -1,22 +1,16 @@
-<img src="./celorus-banner.png" alt="Celorus — the trusted-context layer on companies." width="100%">
+<img src="./celorus-banner.png" alt="Celorus. You have a target this month. Milan has the same one. Milan is the agentic workspace custom-built for sales professionals." width="100%">
 
-## Celorus
+## Milan, by Celorus
 
-**We make knowledge work AI-native.**
+Milan is the agentic workspace custom-built for sales professionals, working to the same monthly target as you. Powered by Celorus's proprietary data and lead generation models, she finds the people who best fit your ideal client at the right time, runs your outreach and follow-ups, and gives you a daily game plan. Wherever your funnel leaks, from prospecting to the meeting, she learns why and fixes it with you. You approve every message and run every meeting. Milan takes care of the rest.
 
-Celorus delivers decision-ready intelligence on companies. Ask for a full
-financial-health report, a cap table, or a straight answer to a specific
-question, and every figure is read from the company's own records and carries
-its source. Celorus reads; it never invents. When a fact is not on record, the
-answer says "not available", never a guess.
+Our data covers India today, and more countries are being added.
 
 **Where to start**
 
-- **The plugin.** Trusted, cited company answers inside the tools you already work
-  in. See [celorus-plugin](https://github.com/Celorus/celorus-plugin).
-- **The context layer.** Agents are only as good as the context they stand on. We
-  build that layer, and it is already live.
+- **In the AI assistant you already use:** the plugin, [celorus-plugin](https://github.com/Celorus/celorus-plugin).
+- **On the web:** [celorus.com](https://celorus.com).
 
-Learn more at [celorus.com](https://celorus.com). Contact tech@celorus.com.
+Every figure carries its source. When a fact is not on record, the answer says "not available", never a guess.
 
-Built by Team Celorus. Made in India.
+Contact: tech@celorus.com. Built by Team Celorus. Made in India.
